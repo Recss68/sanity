@@ -6,7 +6,7 @@ export default {
     {
       name: 'email',
       type: 'string',
-      title: 'Email',
-    },
-  ],
+      title: 'Email'
+    }
+  ]
 }
